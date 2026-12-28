@@ -1,0 +1,1 @@
+Please build a command line ruby program that pulls a list of syndication url's from a text file, uses a sqlite database to determine which entries are new, transform the syndication markup into HTML for emailing, and send the resulting HTML to me via email.
