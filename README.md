@@ -1,7 +1,7 @@
 # feed_digest
 RSS to Email in Ruby
 
-feed_digest.rb was written completely by Gemini. See prompt.txt for the only direction given to Gemini for the creation of the Ruby script.
+feed_digest.rb was written completely by Gemini. See prompt.md for the only direction given to Gemini for the creation of the Ruby script.
 
     ruby feed_digest.rb --help
     
