@@ -3,6 +3,10 @@ RSS to Email in Ruby
 
 feed_digest.rb was written completely by Gemini. See prompt.md for the only direction given to Gemini for the creation of the Ruby script.
 
+The file feeds.txt should contain your list of RSS URL's.  The # symbol works as a comment in this file.
+
+A sqlite3 data file feeds.sqlite3 is created to maintain a list of those entries that you've already seen so that you only get new ones in each email.
+
     ruby feed_digest.rb --help
     
     Usage: feed_digest.rb [options]
